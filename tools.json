@@ -1,0 +1,297 @@
+{
+  "updated_at": "2026-12-23",
+  "criteria": "Free, open-source (MIT/Apache-2.0/GPL/LGPL/AGPL), high-rated video editing, motion graphics, VFX, AI video, and utility tools on GitHub",
+  "categories": [
+    {
+      "id": "nle",
+      "title_ar": "برامج المونتاج غير الخطي (NLE)",
+      "title_en": "Non-Linear Video Editors (NLE)",
+      "tools": [
+        {
+          "name": "OpenCut",
+          "repo": "OpenCut-app/OpenCut",
+          "url": "https://github.com/OpenCut-app/OpenCut",
+          "stars": 100872,
+          "license": "MIT",
+          "description_ar": "بديل CapCut مفتوح المصدر وسهل الاستخدام"
+        },
+        {
+          "name": "Concat",
+          "repo": "jub0t/Concat",
+          "url": "https://github.com/jub0t/Concat",
+          "stars": 29222,
+          "license": "AGPL-3.0",
+          "description_ar": "بديل CapCut مفتوح المصدر مع دعم MCP للأتمتة"
+        },
+        {
+          "name": "FilmCraft",
+          "repo": "storytold/filmcraft",
+          "url": "https://github.com/storytold/filmcraft",
+          "stars": 20228,
+          "license": "Apache-2.0",
+          "description_ar": "محرر فيديو احترافي (بديل Premiere Pro) مبني بالكامل بلغة Rust دون اعتماد على FFmpeg"
+        },
+        {
+          "name": "Shotcut",
+          "repo": "mltframework/shotcut",
+          "url": "https://github.com/mltframework/shotcut",
+          "stars": 16021,
+          "license": "GPL-3.0",
+          "description_ar": "محرر فيديو متعدد المنصات قوي ومستقر"
+        },
+        {
+          "name": "Olive",
+          "repo": "olive-editor/olive",
+          "url": "https://github.com/olive-editor/olive",
+          "stars": 9173,
+          "license": "GPL-3.0",
+          "description_ar": "محرر فيديو غير خطي مفتوح المصدر (آخر تحديث رئيسي ديسمبر 2024)"
+        },
+        {
+          "name": "OpenShot",
+          "repo": "OpenShot/openshot-qt",
+          "url": "https://github.com/OpenShot/openshot-qt",
+          "stars": 6967,
+          "license": "GPL-3.0+",
+          "description_ar": "محرر فيديو سهل ومناسب للمبتدئين مع دعم للرسوم المتحركة والانتقالات"
+        },
+        {
+          "name": "Kdenlive",
+          "repo": "KDE/kdenlive",
+          "url": "https://github.com/KDE/kdenlive",
+          "stars": 6374,
+          "license": "GPL-3.0",
+          "description_ar": "من أعرق وأقوى برامج المونتاج الاحترافية المبنية على إطار MLT و KDE"
+        },
+        {
+          "name": "Clypra",
+          "repo": "AIEraDev/Clypra",
+          "url": "https://github.com/AIEraDev/Clypra",
+          "stars": 3418,
+          "license": "MIT",
+          "description_ar": "محرر فيديو سريع ومسرّع بالعتاد (Rust + Tauri v2 + React 19)"
+        }
+      ]
+    },
+    {
+      "id": "vfx_motion",
+      "title_ar": "الموشن جرافيك والمؤثرات البصرية (VFX & Compositing)",
+      "title_en": "Motion Graphics, VFX & Compositing",
+      "tools": [
+        {
+          "name": "Graphite",
+          "repo": "GraphiteEditor/Graphite",
+          "url": "https://github.com/GraphiteEditor/Graphite",
+          "stars": 28343,
+          "license": "Apache-2.0",
+          "description_ar": "أداة إبداعية ثنائية الأبعاد وموشن جرافيك فوري مبني على العُقد"
+        },
+        {
+          "name": "Blender",
+          "repo": "blender/blender",
+          "url": "https://github.com/blender/blender",
+          "stars": 24170,
+          "license": "GPL-2.0+",
+          "description_ar": "عملاق التصميم ثلاثي الأبعاد ويضم محرر فيديو (VSE) وتركيب مؤثرات بصرية (VFX)"
+        },
+        {
+          "name": "EffectCraft",
+          "repo": "storytold/effectcraft",
+          "url": "https://github.com/storytold/effectcraft",
+          "stars": 10096,
+          "license": "Apache-2.0",
+          "description_ar": "أداة موشن جرافيك وتركيب (بديل After Effects) بلغة Rust مع 300+ تأثير وتصدير Lottie"
+        },
+        {
+          "name": "Natron",
+          "repo": "NatronGitHub/Natron",
+          "url": "https://github.com/NatronGitHub/Natron",
+          "stars": 5867,
+          "license": "GPL-2.0",
+          "description_ar": "برنامج تركيب فيديو ومؤثرات بصرية مبني على العُقد (مشابه لـ Nuke)"
+        },
+        {
+          "name": "Synfig Studio",
+          "repo": "synfig/synfig",
+          "url": "https://github.com/synfig/synfig",
+          "stars": 2580,
+          "license": "GPL-3.0",
+          "description_ar": "برنامج احترافي لتحريك الرسوم المتجهية ثنائية الأبعاد"
+        },
+        {
+          "name": "Friction",
+          "repo": "friction2d/friction",
+          "url": "https://github.com/friction2d/friction",
+          "stars": 2196,
+          "license": "GPL-3.0",
+          "description_ar": "أداة موشن جرافيك ثنائية الأبعاد مفتوحة المصدر وخفيفة"
+        }
+      ]
+    },
+    {
+      "id": "ai_code",
+      "title_ar": "أدوات الذكاء الاصطناعي والمونتاج البرمجي",
+      "title_en": "AI Video & Code-Driven Video",
+      "tools": [
+        {
+          "name": "HyperFrames",
+          "repo": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "stars": 112181,
+          "license": "Apache-2.0",
+          "description_ar": "محرر فيديو AI مفتوح المصدر: اكتب HTML وصيّر MP4 مع دعم وكلاء البرمجة"
+        },
+        {
+          "name": "Manim (3b1b)",
+          "repo": "3b1b/manim",
+          "url": "https://github.com/3b1b/manim",
+          "stars": 98045,
+          "license": "MIT",
+          "description_ar": "محرك الأنيميشن التعليمي والرياضي الشهير بلغة Python"
+        },
+        {
+          "name": "Manim Community",
+          "repo": "ManimCommunity/manim",
+          "url": "https://github.com/ManimCommunity/manim",
+          "stars": 44714,
+          "license": "MIT",
+          "description_ar": "النسخة المجتمعية المطوّرة باستمرار من إطار Manim"
+        },
+        {
+          "name": "Video ShotCraft",
+          "repo": "Vincentwei1021/video-shotcraft",
+          "url": "https://github.com/Vincentwei1021/video-shotcraft",
+          "stars": 28448,
+          "license": "Apache-2.0",
+          "description_ar": "مهارة AI لإنشاء فيديوهات دعائية سينمائية مع 124 وصفة لقطات ومزامنة الإيقاع"
+        },
+        {
+          "name": "Motion Canvas",
+          "repo": "motion-canvas/motion-canvas",
+          "url": "https://github.com/motion-canvas/motion-canvas",
+          "stars": 21532,
+          "license": "MIT",
+          "description_ar": "إنشاء موشن جرافيك وأنيميشن توضيحي باستخدام TypeScript"
+        },
+        {
+          "name": "OpenMotion",
+          "repo": "nexu-io/openmotion",
+          "url": "https://github.com/nexu-io/openmotion",
+          "stars": 20671,
+          "license": "Apache-2.0",
+          "description_ar": "استوديو فيديو وكيل لتحويل أي فيديو مرجعي إلى موشن جرافيك قابل للتعديل"
+        },
+        {
+          "name": "Mo.js",
+          "repo": "mojs/mojs",
+          "url": "https://github.com/mojs/mojs",
+          "stars": 19013,
+          "license": "MIT",
+          "description_ar": "مكتبة أدوات الموشن جرافيك للويب"
+        },
+        {
+          "name": "MoviePy",
+          "repo": "Zulko/moviepy",
+          "url": "https://github.com/Zulko/moviepy",
+          "stars": 15396,
+          "license": "MIT",
+          "description_ar": "مكتبة Python شهيرة لقص ودمج وتعديل الفيديو برمجياً"
+        },
+        {
+          "name": "OpenFilm",
+          "repo": "openfilm/openfilm",
+          "url": "https://github.com/openfilm/openfilm",
+          "stars": 11097,
+          "license": "MIT",
+          "description_ar": "وكيل فيديو مفتوح المصدر يحوّل وكيل البرمجة إلى محرر فيديو مع واجهة تعديل"
+        },
+        {
+          "name": "Editly",
+          "repo": "mifi/editly",
+          "url": "https://github.com/mifi/editly",
+          "stars": 5687,
+          "license": "MIT",
+          "description_ar": "تعديل فيديو تصريحي عبر سطر الأوامر وواجهة برمجية"
+        },
+        {
+          "name": "OpenChatCut",
+          "repo": "0xsline/OpenChatCut",
+          "url": "https://github.com/0xsline/OpenChatCut",
+          "stars": 3735,
+          "license": "AGPL-3.0",
+          "description_ar": "محرر فيديو AI محلي بمحادثة وتايملاين متعدد المسارات مع دعم MCP"
+        }
+      ]
+    },
+    {
+      "id": "utilities",
+      "title_ar": "أدوات القص السريع والتسجيل والتحويل",
+      "title_en": "Utilities, Recording & Codecs",
+      "tools": [
+        {
+          "name": "OBS Studio",
+          "repo": "obsproject/obs-studio",
+          "url": "https://github.com/obsproject/obs-studio",
+          "stars": 81476,
+          "license": "GPL-2.0",
+          "description_ar": "البرنامج القياسي العالمي لتسجيل الشاشة والبث المباشر"
+        },
+        {
+          "name": "FFmpeg",
+          "repo": "FFmpeg/FFmpeg",
+          "url": "https://github.com/FFmpeg/FFmpeg",
+          "stars": 70183,
+          "license": "LGPL-2.1+ / GPL-2.0+",
+          "description_ar": "المحرك الأساسي لمعالجة وتحويل وترميز الفيديو والصوت"
+        },
+        {
+          "name": "LosslessCut",
+          "repo": "mifi/lossless-cut",
+          "url": "https://github.com/mifi/lossless-cut",
+          "stars": 47440,
+          "license": "GPL-2.0",
+          "description_ar": "قص الفيديو والصوت بسرعة فائقة وبدون فقدان جودة"
+        },
+        {
+          "name": "HandBrake",
+          "repo": "HandBrake/HandBrake",
+          "url": "https://github.com/HandBrake/HandBrake",
+          "stars": 25499,
+          "license": "GPL-2.0",
+          "description_ar": "أداة تحويل وضغط الفيديو الاحترافية بين جميع الصيغ"
+        },
+        {
+          "name": "OpenScreen",
+          "repo": "getopenscreen/openscreen",
+          "url": "https://github.com/getopenscreen/openscreen",
+          "stars": 9870,
+          "license": "MIT",
+          "description_ar": "مسجّل شاشة وعروض توضيحية مجاني ومسرّع بالعتاد بدون علامات مائية"
+        }
+      ]
+    },
+    {
+      "id": "artcraft_companions",
+      "title_ar": "أدوات مرافقة من عائلة ArtCraft",
+      "title_en": "ArtCraft Companion Apps",
+      "tools": [
+        {
+          "name": "Craft Launcher",
+          "repo": "storytold/craft-launcher",
+          "url": "https://github.com/storytold/craft-launcher",
+          "stars": 6227,
+          "license": "Apache-2.0",
+          "description_ar": "المشغّل الموحّد لتثبيت وتحديث تطبيقات عائلة ArtCraft"
+        },
+        {
+          "name": "SoundCraft",
+          "repo": "storytold/soundcraft",
+          "url": "https://github.com/storytold/soundcraft",
+          "stars": 4879,
+          "license": "Apache-2.0",
+          "description_ar": "محطة عمل صوتية رقمية (DAW) مفتوحة المصدر لتحرير وميكساج الصوت"
+        }
+      ]
+    }
+  ]
+}
