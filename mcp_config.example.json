@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "filmcraft": {
+      "command": "/path/to/filmcraft-cli",
+      "args": ["mcp"]
+    },
+    "effectcraft": {
+      "command": "/path/to/effectcraft-cli",
+      "args": [
+        "mcp",
+        "--headless",
+        "--automation-read-root",
+        "/path/to/workspace",
+        "--automation-write-root",
+        "/path/to/workspace"
+      ]
+    },
+    "ffmpeg-skill": {
+      "command": "python3",
+      "args": ["/path/to/ffmpeg-skill/mcp/server.py"],
+      "env": {
+        "FFMPEG_SKILL_ROOTS": "/path/to/workspace",
+        "FFMPEG_SKILL_MCP_FULL": "1"
+      }
+    }
+  }
+}
